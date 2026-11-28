@@ -117,6 +117,7 @@ nav a.btn:hover{border-color:var(--c6);color:#fff}
 .ref-ask{display:block;font-weight:400}
 .ref-card .ref-help{background:none;border:0;border-radius:0;padding:0;margin:8px 0 12px;max-width:none}
 .ref-card .ref-help summary{display:inline-flex;align-items:center;white-space:nowrap;font-size:.95rem;font-weight:600;gap:8px;cursor:pointer;text-decoration:none}
+.ref-card .ref-help .ref-nudge-text{text-decoration:underline;text-decoration-color:var(--c5);text-underline-offset:3px}
 .ref-card .ref-help summary::after{font-size:1.1rem;text-decoration:none}
 .ref-help ul{margin:8px 0 0;padding-left:1.2em}
 .ref-help li{margin:2px 0}

@@ -144,7 +144,7 @@ if($("year")) $("year").textContent = new Date().getFullYear();
     const id = "ref-" + p.key;
     card.innerHTML =
       '<label for="' + id + '"><span class="ref-title"></span><span class="ref-ask"></span></label>' +
-      '<details class="ref-help"><summary>Need a nudge?</summary><ul></ul></details>' +
+      '<details class="ref-help"><summary><span class="ref-nudge-text">Need a nudge?</span></summary><ul></ul></details>' +
       '<textarea id="' + id + '" rows="5" placeholder="Write as much or as little as you like, or skip this one."></textarea>' +
       '<div class="ref-count"></div>';
     card.querySelector(".ref-title").textContent = p.title;
